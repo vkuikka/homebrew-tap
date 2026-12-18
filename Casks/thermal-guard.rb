@@ -1,6 +1,6 @@
 cask "thermal-guard" do
-  version "1.4"
-  sha256 "6828af8c6bdcee2579b2e841c66ff1e36f0c5afeb59a27a4ecf4e0da79911d98"
+  version "1.5"
+  sha256 "97d4936ebad02dc7f8906efa156c3e944f3eb5330336f558751eaefcfa3617ea"
 
   url "https://github.com/vkuikka/thermal-guard/releases/download/v#{version}/ThermalGuard-#{version}.zip"
   name "Thermal Guard"
